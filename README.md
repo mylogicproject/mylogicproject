@@ -35,7 +35,7 @@ An interactive web-based application developed as an academic project.
 A collection of programming assignments and exercises related to Data Structures.
 
 - Language: Python
-- Repository:
+- Repository: https://github.com/mylogicproject/tugas-struktur-data
 
 ## 🎯 My Goals
 - Improve programming skills
